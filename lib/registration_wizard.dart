@@ -785,48 +785,7 @@ class _WelcomeLogoHeroState extends State<_WelcomeLogoHero>
   Widget build(BuildContext context) {
     return ScaleTransition(
       scale: _pulseAnim,
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          // Outer glowing ring with gradient feel
-          Container(
-            width: 155,
-            height: 155,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: const Color(0xFF16A34A).withValues(alpha: 0.04),
-              border: Border.all(
-                color: const Color(0xFF16A34A).withValues(alpha: 0.1),
-                width: 1.5,
-              ),
-            ),
-          ),
-          // Middle glowing ring
-          Container(
-            width: 128,
-            height: 128,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: const Color(0xFF16A34A).withValues(alpha: 0.07),
-              border: Border.all(
-                color: const Color(0xFF16A34A).withValues(alpha: 0.2),
-                width: 1.5,
-              ),
-            ),
-          ),
-          // Inner glow core
-          Container(
-            width: 100,
-            height: 100,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: const Color(0xFF16A34A).withValues(alpha: 0.1),
-            ),
-          ),
-          // The Premium Logo Card
-          _LogoWidget(size: 82),
-        ],
-      ),
+      child: _LogoWidget(size: 160),
     );
   }
 }
