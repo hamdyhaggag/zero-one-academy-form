@@ -65,7 +65,7 @@ class RegistrationData {
   String preferredDays = '';
   String preferredTime = '';
   bool hasSmartphone = false;
-  late final String submittedAt;
+  String submittedAt = '';
 
   Map<String, dynamic> toJson() => {
     'fullName': fullName,
@@ -681,22 +681,6 @@ class _WelcomeScreen extends StatelessWidget {
 
           const SizedBox(height: 6),
 
-          // Badge
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-            decoration: BoxDecoration(
-              color: _RegColors.primarySurface,
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: _RegColors.primaryBorder),
-            ),
-            child: Text(
-              'التسجيل المبدئي',
-              style: _RegTextStyles.label(13, color: _RegColors.primary),
-            ),
-          ),
-
-          const SizedBox(height: 22),
-
           // Description card
           Container(
             width: double.infinity,
@@ -741,7 +725,7 @@ class _WelcomeScreen extends StatelessWidget {
                     const Text('⏱️', style: TextStyle(fontSize: 14)),
                     const SizedBox(width: 6),
                     Text(
-                      'المدة المتوقعة: أقل من دقيقة',
+                      'المدة المتوقع للتسجيل : أقل من دقيقة',
                       style: _RegTextStyles.label(
                         12,
                         color: const Color(0xFF92400E),
@@ -762,13 +746,6 @@ class _WelcomeScreen extends StatelessWidget {
             icon: Icons.arrow_back_rounded,
           ),
 
-          const SizedBox(height: 12),
-
-          Text(
-            'بياناتك آمنة ومحمية 🔒',
-            style: _RegTextStyles.body(12, color: _RegColors.textMuted),
-            textAlign: TextAlign.center,
-          ),
         ],
       ),
     );
