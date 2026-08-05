@@ -725,7 +725,7 @@ class _WelcomeScreen extends StatelessWidget {
                     const Text('⏱️', style: TextStyle(fontSize: 14)),
                     const SizedBox(width: 6),
                     Text(
-                      'المدة المتوقع للتسجيل : أقل من دقيقة',
+                      'المدة المتوقعة للتسجيل : أقل من دقيقة',
                       style: _RegTextStyles.label(
                         12,
                         color: const Color(0xFF92400E),
@@ -745,7 +745,6 @@ class _WelcomeScreen extends StatelessWidget {
             onTap: onStart,
             icon: Icons.arrow_back_rounded,
           ),
-
         ],
       ),
     );
@@ -783,10 +782,7 @@ class _WelcomeLogoHeroState extends State<_WelcomeLogoHero>
 
   @override
   Widget build(BuildContext context) {
-    return ScaleTransition(
-      scale: _pulseAnim,
-      child: _LogoWidget(size: 160),
-    );
+    return ScaleTransition(scale: _pulseAnim, child: _LogoWidget(size: 160));
   }
 }
 
